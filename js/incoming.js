@@ -10,11 +10,11 @@ const incoming = [
 
 */
 {
-    nome: "Session IPA",
-    ibu: "37",
-    abv: "4,5%",
-    previsao: "Dry Hop",
-    progresso: 60
+    nome: "APA Cascade",
+    ibu: "40",
+    abv: "5,1%",
+    previsao: "Fermentando",
+    progresso: 20
 },
 /*
 {
@@ -29,8 +29,8 @@ const incoming = [
     nome: "Monster Ale",
     ibu: "???",
     abv: "???",
-    previsao: "Esperando levedura",
-    progresso: 10
+    previsao: "No carvalho",
+    progresso: 50
 },
 
 ];
